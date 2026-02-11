@@ -1,0 +1,12 @@
+dist/
+deploy_versions/
+.temp/
+.rn_temp/
+node_modules/
+.DS_Store
+.swc
+yarn.lock
+.vscode/
+.idea/
+git config --global user.name "Jonny621"
+git config --global user.email "piaoyu0218@gmail.com"
